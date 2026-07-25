@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUDIP GAMING - Official Topup Store</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+body{background:#0a0a0a;color:#fff}
+header{background:linear-gradient(90deg,#ff0000,#8b0000);padding:15px;text-align:center;position:sticky;top:0;z-index:999}
+.logo{width:90px;height:90px;border-radius:50%;border:3px solid #ffd700;margin-bottom:8px}
+header h1{font-size:28px;font-weight:900;letter-spacing:2px;color:#ffd700}
+.social{display:flex;justify-content:center;gap:15px;margin-top:10px;flex-wrap:wrap}
+.social a{background:#fff;color:#000;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700;font-size:13px}
+.banner{background:url('https://i.imgur.com/8KmQzQk.jpg') center/cover; padding:40px 20px; text-align:center}
+.banner-logo{width:150px;height:150px;border-radius:50%;border:4px solid #00ffea;box-shadow:0 0 20px #00ffea;margin-bottom:15px}
+.banner h2{font-size:32px;color:#00ffea;text-shadow:0 0 10px #00ffea}
+.topup-section{padding:30px 15px;max-width:600px;margin:auto}
+.topup-section h3{text-align:center;font-size:24px;margin-bottom:20px;color:#ffd700}
+.item{display:flex;justify-content:space-between;background:#1a1a1a;margin:8px 0;padding:12px 16px;border-radius:10px;border-left:4px solid #00ffea}
+.diamond{color:#00aaff;font-weight:700}
+.price{color:#ffd700;font-weight:700}
+.whatsapp-btn{display:block;text-align:center;background:#25D366;color:#fff;padding:15px;margin:20px;border-radius:12px;font-size:18px;font-weight:900;text-decoration:none}
+footer{text-align:center;padding:20px;font-size:12px;color:#777}
+</style>
+</head>
+<body>
+<header>
+<img src="https://i.imgur.com/YOUR_LOGO_LINK.png" class="logo" alt="Sudip Gaming Logo">
+<h1>SUDIP GAMING</h1>
+<div class="social">
+<a href="https://youtube.com/@sudipgamingg" target="_blank">YouTube</a>
+<a href="https://tiktok.com/@ur_sudip27" target="_blank">TikTok</a>
+<a href="https://chat.whatsapp.com/LxYAWHZnOb7LvRbBavHsa9?mode=gi_t" target="_blank">WhatsApp Group</a>
+</div>
+</header>
+
+<div class="banner">
+<img src="https://i.imgur.com/YOUR_LOGO_LINK.png" class="banner-logo" alt="Sudip Gaming">
+<h2>FREE FIRE TOPUP STORE</h2>
+<p>Instant Topup | 24/7 Service</p>
+</div>
+
+<div class="topup-section">
+<h3>💎 DIAMOND TOPUP PRICE LIST</h3>
+<div class="item"><span class="diamond">115 💎</span><span class="price">105 RS</span></div>
+<div class="item"><span class="diamond">240 💎</span><span class="price">210 RS</span></div>
+<div class="item"><span class="diamond">355 💎</span><span class="price">310 RS</span></div>
+<div class="item"><span class="diamond">480 💎</span><span class="price">410 RS</span></div>
+<div class="item"><span class="diamond">610 💎</span><span class="price">520 RS</span></div>
+<div class="item"><span class="diamond">850 💎</span><span class="price">710 RS</span></div>
+<div class="item"><span class="diamond">1090 💎</span><span class="price">910 RS</span></div>
+<div class="item"><span class="diamond">1240 💎</span><span class="price">1020 RS</span></div>
+<div class="item"><span class="diamond">1720 💎</span><span class="price">1420 RS</span></div>
+<div class="item"><span class="diamond">1850 💎</span><span class="price">1520 RS</span></div>
+<div class="item"><span class="diamond">2090 💎</span><span class="price">1720 RS</span></div>
+<div class="item"><span class="diamond">2530 💎</span><span class="price">2000 RS</span></div>
+<div class="item"><span class="diamond">5060 💎</span><span class="price">3980 RS</span></div>
+<div class="item"><span class="diamond">10120 💎</span><span class="price">7920 RS</span></div>
+
+<h3 style="margin-top:25px;">🎟️ MEMBERSHIP</h3>
+<div class="item"><span>Weekly</span><span class="price">215 RS</span></div>
+<div class="item"><span>Monthly</span><span class="price">1020 RS</span></div>
+<div class="item"><span>Weekly Lite</span><span class="price">85 RS</span></div>
+<div class="item"><span>Level Up</span><span class="price">650 RS</span></div>
+
+<a href="https://chat.whatsapp.com/LxYAWHZnOb7LvRbBavHsa9?mode=gi_t" class="whatsapp-btn">Order on WhatsApp</a>
+</div>
+<footer> © 2026 SUDIP GAMING. All Rights Reserved. </footer>
+</body>
+</html>
+
+
